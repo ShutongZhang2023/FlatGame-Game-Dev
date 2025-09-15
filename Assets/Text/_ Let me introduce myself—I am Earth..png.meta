@@ -1,0 +1,299 @@
+fileFormatVersion: 2
+guid: 59fbb1782c900d8439334544c428afab
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2431297161348571983
+    second: "_ Let me introduce myself\u2014I am Earth._0"
+  - first:
+      213: -4308869381101341648
+    second: "_ Let me introduce myself\u2014I am Earth._1"
+  - first:
+      213: 6783491525768009292
+    second: "_ Let me introduce myself\u2014I am Earth._2"
+  - first:
+      213: -8572581978019043368
+    second: "_ Let me introduce myself\u2014I am Earth._3"
+  - first:
+      213: 2257740876173170118
+    second: "_ Let me introduce myself\u2014I am Earth._4"
+  - first:
+      213: -1371530612709277159
+    second: "_ Let me introduce myself\u2014I am Earth._5"
+  - first:
+      213: 4733827135124834719
+    second: "_ Let me introduce myself\u2014I am Earth._6"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "_ Let me introduce myself\u2014I am Earth._0"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 13
+        width: 47
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f43e89df2e3bdb120800000000000000
+      internalID: 2431297161348571983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "_ Let me introduce myself\u2014I am Earth._1"
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 14
+        width: 41
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 034b5e39022d334c0800000000000000
+      internalID: -4308869381101341648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "_ Let me introduce myself\u2014I am Earth._2"
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 12
+        width: 131
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c46564a2a9dc32e50800000000000000
+      internalID: 6783491525768009292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "_ Let me introduce myself\u2014I am Earth._3"
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 0
+        width: 124
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d762484c12180980800000000000000
+      internalID: -8572581978019043368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "_ Let me introduce myself\u2014I am Earth._4"
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 14
+        width: 24
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c55e276d5b155f10800000000000000
+      internalID: 2257740876173170118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "_ Let me introduce myself\u2014I am Earth._5"
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 13
+        width: 40
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 912c3e6ac2857fce0800000000000000
+      internalID: -1371530612709277159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "_ Let me introduce myself\u2014I am Earth._6"
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 12
+        width: 85
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f998831d2bee1b140800000000000000
+      internalID: 4733827135124834719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "_ Let me introduce myself\u2014I am Earth._0": 2431297161348571983
+      "_ Let me introduce myself\u2014I am Earth._1": -4308869381101341648
+      "_ Let me introduce myself\u2014I am Earth._2": 6783491525768009292
+      "_ Let me introduce myself\u2014I am Earth._3": -8572581978019043368
+      "_ Let me introduce myself\u2014I am Earth._4": 2257740876173170118
+      "_ Let me introduce myself\u2014I am Earth._5": -1371530612709277159
+      "_ Let me introduce myself\u2014I am Earth._6": 4733827135124834719
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

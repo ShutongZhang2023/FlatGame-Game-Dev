@@ -1,0 +1,533 @@
+fileFormatVersion: 2
+guid: 12890ffed4994bd4d9779eedb2693a4a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2298832694799471595
+    second: You must be wondering_ is there life here__0
+  - first:
+      213: -1195637724155230016
+    second: You must be wondering_ is there life here__1
+  - first:
+      213: 6519496639859590865
+    second: You must be wondering_ is there life here__2
+  - first:
+      213: 5827065025234625244
+    second: You must be wondering_ is there life here__3
+  - first:
+      213: -3177939383767014047
+    second: You must be wondering_ is there life here__4
+  - first:
+      213: 8639531067757352546
+    second: You must be wondering_ is there life here__5
+  - first:
+      213: 9182612476219523092
+    second: You must be wondering_ is there life here__6
+  - first:
+      213: -3178511737364057263
+    second: You must be wondering_ is there life here__7
+  - first:
+      213: -4514215845018973480
+    second: You must be wondering_ is there life here__8
+  - first:
+      213: -1767053100640157940
+    second: You must be wondering_ is there life here__9
+  - first:
+      213: 3137476825391745977
+    second: You must be wondering_ is there life here__10
+  - first:
+      213: 1584097578572329161
+    second: You must be wondering_ is there life here__11
+  - first:
+      213: -5088921999130070600
+    second: You must be wondering_ is there life here__12
+  - first:
+      213: 7423188617356503700
+    second: You must be wondering_ is there life here__13
+  - first:
+      213: -399190400337440166
+    second: You must be wondering_ is there life here__14
+  - first:
+      213: -18520232956961343
+    second: You must be wondering_ is there life here__15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: You must be wondering_ is there life here__0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 30
+        width: 42
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be3939bf72817ef10800000000000000
+      internalID: 2298832694799471595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: You must be wondering_ is there life here__1
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 30
+        width: 55
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c8cbab13dd386fe0800000000000000
+      internalID: -1195637724155230016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: You must be wondering_ is there life here__2
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 28
+        width: 27
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d60f25f6a7e97a50800000000000000
+      internalID: 6519496639859590865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: You must be wondering_ is there life here__3
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 31
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd2663074c4edd050800000000000000
+      internalID: 5827065025234625244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: You must be wondering_ is there life here__4
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 29
+        width: 62
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 165e7d8c7f0b5e3d0800000000000000
+      internalID: -3177939383767014047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: You must be wondering_ is there life here__5
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 29
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 266d0af5bb7c5e770800000000000000
+      internalID: 8639531067757352546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: You must be wondering_ is there life here__6
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 20
+        width: 13
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 410822345613f6f70800000000000000
+      internalID: 9182612476219523092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: You must be wondering_ is there life here__7
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 38
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15371045a68a3e3d0800000000000000
+      internalID: -3178511737364057263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: You must be wondering_ is there life here__8
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 30
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8da44363b984a51c0800000000000000
+      internalID: -4514215845018973480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: You must be wondering_ is there life here__9
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 30
+        width: 57
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0f3715319a2a77e0800000000000000
+      internalID: -1767053100640157940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: You must be wondering_ is there life here__10
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 30
+        width: 8
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bbce74bc8e8a8b20800000000000000
+      internalID: 3137476825391745977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: You must be wondering_ is there life here__11
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 30
+        width: 28
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c03c54da58dbf510800000000000000
+      internalID: 1584097578572329161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: You must be wondering_ is there life here__12
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 30
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b17e2077648069b0800000000000000
+      internalID: -5088921999130070600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: You must be wondering_ is there life here__13
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 0
+        width: 47
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49ae14eb7b6740760800000000000000
+      internalID: 7423188617356503700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: You must be wondering_ is there life here__14
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 4
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a521426227ac57af0800000000000000
+      internalID: -399190400337440166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: You must be wondering_ is there life here__15
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 0
+        width: 6
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cd517d32f33ebff0800000000000000
+      internalID: -18520232956961343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      You must be wondering_ is there life here__0: 2298832694799471595
+      You must be wondering_ is there life here__1: -1195637724155230016
+      You must be wondering_ is there life here__10: 3137476825391745977
+      You must be wondering_ is there life here__11: 1584097578572329161
+      You must be wondering_ is there life here__12: -5088921999130070600
+      You must be wondering_ is there life here__13: 7423188617356503700
+      You must be wondering_ is there life here__14: -399190400337440166
+      You must be wondering_ is there life here__15: -18520232956961343
+      You must be wondering_ is there life here__2: 6519496639859590865
+      You must be wondering_ is there life here__3: 5827065025234625244
+      You must be wondering_ is there life here__4: -3177939383767014047
+      You must be wondering_ is there life here__5: 8639531067757352546
+      You must be wondering_ is there life here__6: 9182612476219523092
+      You must be wondering_ is there life here__7: -3178511737364057263
+      You must be wondering_ is there life here__8: -4514215845018973480
+      You must be wondering_ is there life here__9: -1767053100640157940
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
