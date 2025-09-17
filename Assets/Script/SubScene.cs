@@ -53,7 +53,7 @@ public class SubScene : MonoBehaviour
     }
 
     private IEnumerator BackToOrigin() {
-        yield return new WaitForSeconds(duration + 5f);
+        yield return new WaitForSeconds(duration + 10f);
 
         CameraControl.instance.changeBound(oldBound);
         PlayerController.instance.changeBound(oldBound);
