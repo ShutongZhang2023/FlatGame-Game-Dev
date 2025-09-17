@@ -46,7 +46,7 @@ public class Protal : MonoBehaviour
 
         foreach (GameObject obj in toDisable)
         {
-            obj.SetActive(false);
+            if(obj!=null) obj.SetActive(false);
         }
         foreach (GameObject obj in toEnable)
         {

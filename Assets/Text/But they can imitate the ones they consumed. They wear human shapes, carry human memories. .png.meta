@@ -1,0 +1,873 @@
+fileFormatVersion: 2
+guid: c4b543c886f389d439c76297f5ee88fc
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -573326986000625478
+    second: "But they can imitate the ones they consumed. They wear human shapes,
+      carry human memories.\L_0"
+  - first:
+      213: -7449732924275679465
+    second: "But they can imitate the ones they consumed. They wear human shapes,
+      carry human memories.\L_1"
+  - first:
+      213: -9049309476775554150
+    second: "But they can imitate the ones they consumed. They wear human shapes,
+      carry human memories.\L_2"
+  - first:
+      213: -5029617805466390552
+    second: "But they can imitate the ones they consumed. They wear human shapes,
+      carry human memories.\L_3"
+  - first:
+      213: 8706323961792265515
+    second: "But they can imitate the ones they consumed. They wear human shapes,
+      carry human memories.\L_4"
+  - first:
+      213: 8217045271887315818
+    second: "But they can imitate the ones they consumed. They wear human shapes,
+      carry human memories.\L_5"
+  - first:
+      213: 4578414146673799980
+    second: "But they can imitate the ones they consumed. They wear human shapes,
+      carry human memories.\L_6"
+  - first:
+      213: -1942170413705508866
+    second: "But they can imitate the ones they consumed. They wear human shapes,
+      carry human memories.\L_7"
+  - first:
+      213: -3468796031953413450
+    second: "But they can imitate the ones they consumed. They wear human shapes,
+      carry human memories.\L_8"
+  - first:
+      213: 2798685414211317234
+    second: "But they can imitate the ones they consumed. They wear human shapes,
+      carry human memories.\L_9"
+  - first:
+      213: 3954822250238183134
+    second: "But they can imitate the ones they consumed. They wear human shapes,
+      carry human memories.\L_10"
+  - first:
+      213: -8296405592406331738
+    second: "But they can imitate the ones they consumed. They wear human shapes,
+      carry human memories.\L_11"
+  - first:
+      213: 3414755199083399125
+    second: "But they can imitate the ones they consumed. They wear human shapes,
+      carry human memories.\L_12"
+  - first:
+      213: -6161708644055359385
+    second: "But they can imitate the ones they consumed. They wear human shapes,
+      carry human memories.\L_13"
+  - first:
+      213: -8444623351453531903
+    second: "But they can imitate the ones they consumed. They wear human shapes,
+      carry human memories.\L_14"
+  - first:
+      213: 96361921875834878
+    second: "But they can imitate the ones they consumed. They wear human shapes,
+      carry human memories.\L_15"
+  - first:
+      213: -7974103437433020314
+    second: "But they can imitate the ones they consumed. They wear human shapes,
+      carry human memories.\L_16"
+  - first:
+      213: -402597689184059282
+    second: "But they can imitate the ones they consumed. They wear human shapes,
+      carry human memories.\L_17"
+  - first:
+      213: -7496115786487589872
+    second: "But they can imitate the ones they consumed. They wear human shapes,
+      carry human memories.\L_18"
+  - first:
+      213: -1624760093131932219
+    second: "But they can imitate the ones they consumed. They wear human shapes,
+      carry human memories.\L_19"
+  - first:
+      213: 960297663221231670
+    second: "But they can imitate the ones they consumed. They wear human shapes,
+      carry human memories.\L_20"
+  - first:
+      213: -8066386650684514396
+    second: "But they can imitate the ones they consumed. They wear human shapes,
+      carry human memories.\L_21"
+  - first:
+      213: -2366108613965259430
+    second: "But they can imitate the ones they consumed. They wear human shapes,
+      carry human memories.\L_22"
+  - first:
+      213: -2574673798603612296
+    second: "But they can imitate the ones they consumed. They wear human shapes,
+      carry human memories.\L_23"
+  - first:
+      213: -1885158861478474655
+    second: "But they can imitate the ones they consumed. They wear human shapes,
+      carry human memories.\L_24"
+  - first:
+      213: 2242744212198672064
+    second: "But they can imitate the ones they consumed. They wear human shapes,
+      carry human memories.\L_25"
+  - first:
+      213: -7410731738923393368
+    second: "But they can imitate the ones they consumed. They wear human shapes,
+      carry human memories.\L_26"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "But they can imitate the ones they consumed. They wear human shapes,
+        carry human memories.\L_0"
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 40
+        width: 45
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab09943d4222b08f0800000000000000
+      internalID: -573326986000625478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "But they can imitate the ones they consumed. They wear human shapes,
+        carry human memories.\L_1"
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 29
+        width: 48
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71f1401306b3d9890800000000000000
+      internalID: -7449732924275679465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "But they can imitate the ones they consumed. They wear human shapes,
+        carry human memories.\L_2"
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 39
+        width: 37
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a939736e9f46a6280800000000000000
+      internalID: -9049309476775554150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "But they can imitate the ones they consumed. They wear human shapes,
+        carry human memories.\L_3"
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 40
+        width: 8
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ef22350145333ab0800000000000000
+      internalID: -5029617805466390552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "But they can imitate the ones they consumed. They wear human shapes,
+        carry human memories.\L_4"
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 40
+        width: 68
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2d7912e38313d870800000000000000
+      internalID: 8706323961792265515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "But they can imitate the ones they consumed. They wear human shapes,
+        carry human memories.\L_5"
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 40
+        width: 36
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a638526932fc80270800000000000000
+      internalID: 8217045271887315818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "But they can imitate the ones they consumed. They wear human shapes,
+        carry human memories.\L_6"
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 39
+        width: 49
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c237d1fa86bc98f30800000000000000
+      internalID: 4578414146673799980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "But they can imitate the ones they consumed. They wear human shapes,
+        carry human memories.\L_7"
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 29
+        width: 48
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef74fcd7c460c05e0800000000000000
+      internalID: -1942170413705508866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "But they can imitate the ones they consumed. They wear human shapes,
+        carry human memories.\L_8"
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 39
+        width: 37
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bad12d236c5cdfc0800000000000000
+      internalID: -3468796031953413450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "But they can imitate the ones they consumed. They wear human shapes,
+        carry human memories.\L_9"
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 41
+        width: 28
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fde1206e8de6d620800000000000000
+      internalID: 2798685414211317234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "But they can imitate the ones they consumed. They wear human shapes,
+        carry human memories.\L_10"
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 40
+        width: 43
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed6024f02e952e630800000000000000
+      internalID: 3954822250238183134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "But they can imitate the ones they consumed. They wear human shapes,
+        carry human memories.\L_11"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 48
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ae6e08e11f3ddc80800000000000000
+      internalID: -8296405592406331738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "But they can imitate the ones they consumed. They wear human shapes,
+        carry human memories.\L_12"
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 10
+        width: 49
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d7c84ce2c5a36f20800000000000000
+      internalID: 3414755199083399125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "But they can imitate the ones they consumed. They wear human shapes,
+        carry human memories.\L_13"
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 10
+        width: 14
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76060a562a63d7aa0800000000000000
+      internalID: -6161708644055359385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "But they can imitate the ones they consumed. They wear human shapes,
+        carry human memories.\L_14"
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 9
+        width: 54
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 101c4aaadcbaeca80800000000000000
+      internalID: -8444623351453531903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "But they can imitate the ones they consumed. They wear human shapes,
+        carry human memories.\L_15"
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 10
+        width: 25
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef7784b48a8565100800000000000000
+      internalID: 96361921875834878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "But they can imitate the ones they consumed. They wear human shapes,
+        carry human memories.\L_16"
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 10
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66065991c2b465190800000000000000
+      internalID: -7974103437433020314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "But they can imitate the ones they consumed. They wear human shapes,
+        carry human memories.\L_17"
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 0
+        width: 38
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e608ac4e88fa96af0800000000000000
+      internalID: -402597689184059282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "But they can imitate the ones they consumed. They wear human shapes,
+        carry human memories.\L_18"
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 7
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0149537886278f790800000000000000
+      internalID: -7496115786487589872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "But they can imitate the ones they consumed. They wear human shapes,
+        carry human memories.\L_19"
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 10
+        width: 35
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cdf3abbd41b379e0800000000000000
+      internalID: -1624760093131932219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "But they can imitate the ones they consumed. They wear human shapes,
+        carry human memories.\L_20"
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 0
+        width: 24
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63070f603a9a35d00800000000000000
+      internalID: 960297663221231670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "But they can imitate the ones they consumed. They wear human shapes,
+        carry human memories.\L_21"
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 10
+        width: 13
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4af1ff824107e0090800000000000000
+      internalID: -8066386650684514396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "But they can imitate the ones they consumed. They wear human shapes,
+        carry human memories.\L_22"
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 11
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5ddb9470c4e92fd0800000000000000
+      internalID: -2366108613965259430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "But they can imitate the ones they consumed. They wear human shapes,
+        carry human memories.\L_23"
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 9
+        width: 40
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87fd9b542dbe44cd0800000000000000
+      internalID: -2574673798603612296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "But they can imitate the ones they consumed. They wear human shapes,
+        carry human memories.\L_24"
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 10
+        width: 29
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16c4564e00296d5e0800000000000000
+      internalID: -1885158861478474655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "But they can imitate the ones they consumed. They wear human shapes,
+        carry human memories.\L_25"
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 10
+        width: 39
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c64a2a7af3df1f10800000000000000
+      internalID: 2242744212198672064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "But they can imitate the ones they consumed. They wear human shapes,
+        carry human memories.\L_26"
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 10
+        width: 34
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ae12c74fbac72990800000000000000
+      internalID: -7410731738923393368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "But they can imitate the ones they consumed. They wear human shapes, carry human memories.\L_0": -573326986000625478
+      "But they can imitate the ones they consumed. They wear human shapes, carry human memories.\L_1": -7449732924275679465
+      "But they can imitate the ones they consumed. They wear human shapes, carry human memories.\L_10": 3954822250238183134
+      "But they can imitate the ones they consumed. They wear human shapes, carry human memories.\L_11": -8296405592406331738
+      "But they can imitate the ones they consumed. They wear human shapes, carry human memories.\L_12": 3414755199083399125
+      "But they can imitate the ones they consumed. They wear human shapes, carry human memories.\L_13": -6161708644055359385
+      "But they can imitate the ones they consumed. They wear human shapes, carry human memories.\L_14": -8444623351453531903
+      "But they can imitate the ones they consumed. They wear human shapes, carry human memories.\L_15": 96361921875834878
+      "But they can imitate the ones they consumed. They wear human shapes, carry human memories.\L_16": -7974103437433020314
+      "But they can imitate the ones they consumed. They wear human shapes, carry human memories.\L_17": -402597689184059282
+      "But they can imitate the ones they consumed. They wear human shapes, carry human memories.\L_18": -7496115786487589872
+      "But they can imitate the ones they consumed. They wear human shapes, carry human memories.\L_19": -1624760093131932219
+      "But they can imitate the ones they consumed. They wear human shapes, carry human memories.\L_2": -9049309476775554150
+      "But they can imitate the ones they consumed. They wear human shapes, carry human memories.\L_20": 960297663221231670
+      "But they can imitate the ones they consumed. They wear human shapes, carry human memories.\L_21": -8066386650684514396
+      "But they can imitate the ones they consumed. They wear human shapes, carry human memories.\L_22": -2366108613965259430
+      "But they can imitate the ones they consumed. They wear human shapes, carry human memories.\L_23": -2574673798603612296
+      "But they can imitate the ones they consumed. They wear human shapes, carry human memories.\L_24": -1885158861478474655
+      "But they can imitate the ones they consumed. They wear human shapes, carry human memories.\L_25": 2242744212198672064
+      "But they can imitate the ones they consumed. They wear human shapes, carry human memories.\L_26": -7410731738923393368
+      "But they can imitate the ones they consumed. They wear human shapes, carry human memories.\L_3": -5029617805466390552
+      "But they can imitate the ones they consumed. They wear human shapes, carry human memories.\L_4": 8706323961792265515
+      "But they can imitate the ones they consumed. They wear human shapes, carry human memories.\L_5": 8217045271887315818
+      "But they can imitate the ones they consumed. They wear human shapes, carry human memories.\L_6": 4578414146673799980
+      "But they can imitate the ones they consumed. They wear human shapes, carry human memories.\L_7": -1942170413705508866
+      "But they can imitate the ones they consumed. They wear human shapes, carry human memories.\L_8": -3468796031953413450
+      "But they can imitate the ones they consumed. They wear human shapes, carry human memories.\L_9": 2798685414211317234
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

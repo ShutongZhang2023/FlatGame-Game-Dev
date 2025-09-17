@@ -20,11 +20,4 @@ public class TextScale : MonoBehaviour
         transform.DOScale(scaleFactor, duration).SetLoops(-1, LoopType.Yoyo).SetEase(Ease.InOutSine);
     }
 
-    private void OnTriggerEnter2D(Collider2D collision)
-    {
-        if (collision.CompareTag("player")){ 
-            spriteRenderer.DOFade(0, 0.5f).OnComplete(() => Destroy(gameObject));
-        }
-    }
-
 }

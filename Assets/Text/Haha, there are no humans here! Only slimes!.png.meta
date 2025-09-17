@@ -1,0 +1,585 @@
+fileFormatVersion: 2
+guid: 7fcc1e8d537af5b4fa879aee478dd352
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8007762035060383613
+    second: Haha, there are no humans here! Only slimes!_0
+  - first:
+      213: -6400766560611741891
+    second: Haha, there are no humans here! Only slimes!_1
+  - first:
+      213: 804598971029120518
+    second: Haha, there are no humans here! Only slimes!_2
+  - first:
+      213: -1591028785363970178
+    second: Haha, there are no humans here! Only slimes!_3
+  - first:
+      213: -2793283058291755598
+    second: Haha, there are no humans here! Only slimes!_4
+  - first:
+      213: 7071907574066945906
+    second: Haha, there are no humans here! Only slimes!_5
+  - first:
+      213: 1759175567946632998
+    second: Haha, there are no humans here! Only slimes!_6
+  - first:
+      213: 1646224161589243384
+    second: Haha, there are no humans here! Only slimes!_7
+  - first:
+      213: 6691403755234527856
+    second: Haha, there are no humans here! Only slimes!_8
+  - first:
+      213: -8188107464585187462
+    second: Haha, there are no humans here! Only slimes!_9
+  - first:
+      213: -6011659596608753957
+    second: Haha, there are no humans here! Only slimes!_10
+  - first:
+      213: -5503325136921178232
+    second: Haha, there are no humans here! Only slimes!_11
+  - first:
+      213: 3871632634220000287
+    second: Haha, there are no humans here! Only slimes!_12
+  - first:
+      213: 712657017906980313
+    second: Haha, there are no humans here! Only slimes!_13
+  - first:
+      213: 7430190265914890399
+    second: Haha, there are no humans here! Only slimes!_14
+  - first:
+      213: -1424644338641343262
+    second: Haha, there are no humans here! Only slimes!_15
+  - first:
+      213: -9038668428638608222
+    second: Haha, there are no humans here! Only slimes!_16
+  - first:
+      213: -7880700258837370528
+    second: Haha, there are no humans here! Only slimes!_17
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Haha, there are no humans here! Only slimes!_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 40
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 380ed562bd6bed090800000000000000
+      internalID: -8007762035060383613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Haha, there are no humans here! Only slimes!_1
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 40
+        width: 25
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3fc980d9b8eb27a0800000000000000
+      internalID: -6400766560611741891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Haha, there are no humans here! Only slimes!_2
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 40
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 606e5de40828a2b00800000000000000
+      internalID: 804598971029120518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Haha, there are no humans here! Only slimes!_3
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 40
+        width: 57
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7795f4dfb78be9e0800000000000000
+      internalID: -1591028785363970178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Haha, there are no humans here! Only slimes!_4
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 40
+        width: 35
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b53761abd34c39d0800000000000000
+      internalID: -2793283058291755598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Haha, there are no humans here! Only slimes!_5
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 39
+        width: 26
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27f97a45876742260800000000000000
+      internalID: 7071907574066945906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Haha, there are no humans here! Only slimes!_6
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 40
+        width: 13
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62f4109cbd8d96810800000000000000
+      internalID: 1759175567946632998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Haha, there are no humans here! Only slimes!_7
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 40
+        width: 42
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fd2134272098d610800000000000000
+      internalID: 1646224161589243384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Haha, there are no humans here! Only slimes!_8
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 39
+        width: 25
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07a08774344acdc50800000000000000
+      internalID: 6691403755234527856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Haha, there are no humans here! Only slimes!_9
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 40
+        width: 52
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7feca6b4affd5e80800000000000000
+      internalID: -8188107464585187462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Haha, there are no humans here! Only slimes!_10
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 47
+        width: 9
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bde2191b27b429ca0800000000000000
+      internalID: -6011659596608753957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Haha, there are no humans here! Only slimes!_11
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 37
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88fc55222f240a3b0800000000000000
+      internalID: -5503325136921178232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Haha, there are no humans here! Only slimes!_12
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 17
+        width: 9
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f143e773e5dcab530800000000000000
+      internalID: 3871632634220000287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Haha, there are no humans here! Only slimes!_13
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 9
+        width: 33
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d5e80f28cdd3e900800000000000000
+      internalID: 712657017906980313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Haha, there are no humans here! Only slimes!_14
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 0
+        width: 14
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f981c651ea65d1760800000000000000
+      internalID: 7430190265914890399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Haha, there are no humans here! Only slimes!_15
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 10
+        width: 20
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ece208a585aa3ce0800000000000000
+      internalID: -1424644338641343262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Haha, there are no humans here! Only slimes!_16
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 10
+        width: 8
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a4257cf3f2309280800000000000000
+      internalID: -9038668428638608222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Haha, there are no humans here! Only slimes!_17
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 10
+        width: 45
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0696baa4ed022a290800000000000000
+      internalID: -7880700258837370528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Haha, there are no humans here! Only slimes!_0: -8007762035060383613
+      Haha, there are no humans here! Only slimes!_1: -6400766560611741891
+      Haha, there are no humans here! Only slimes!_10: -6011659596608753957
+      Haha, there are no humans here! Only slimes!_11: -5503325136921178232
+      Haha, there are no humans here! Only slimes!_12: 3871632634220000287
+      Haha, there are no humans here! Only slimes!_13: 712657017906980313
+      Haha, there are no humans here! Only slimes!_14: 7430190265914890399
+      Haha, there are no humans here! Only slimes!_15: -1424644338641343262
+      Haha, there are no humans here! Only slimes!_16: -9038668428638608222
+      Haha, there are no humans here! Only slimes!_17: -7880700258837370528
+      Haha, there are no humans here! Only slimes!_2: 804598971029120518
+      Haha, there are no humans here! Only slimes!_3: -1591028785363970178
+      Haha, there are no humans here! Only slimes!_4: -2793283058291755598
+      Haha, there are no humans here! Only slimes!_5: 7071907574066945906
+      Haha, there are no humans here! Only slimes!_6: 1759175567946632998
+      Haha, there are no humans here! Only slimes!_7: 1646224161589243384
+      Haha, there are no humans here! Only slimes!_8: 6691403755234527856
+      Haha, there are no humans here! Only slimes!_9: -8188107464585187462
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
