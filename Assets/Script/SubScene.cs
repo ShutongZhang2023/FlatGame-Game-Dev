@@ -62,6 +62,7 @@ public class SubScene : MonoBehaviour
 
         newMid.DOFade(0, duration).OnComplete(() => newMid.gameObject.SetActive(false));
         oldMid.color = new Color(1, 1, 1, 0);
+        oldMid.transform.localScale = Vector3.one;
         oldMid.gameObject.SetActive(true);
         oldMid.DOFade(1, duration);
 
